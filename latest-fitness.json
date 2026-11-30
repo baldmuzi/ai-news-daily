@@ -1,33 +1,33 @@
 {
-  "edition": "0127",
-  "date": "2026年11月27日 09:14",
-  "intro": "全球女性运动新变化聚焦加重训练装备、旅行房内健身、围绝经期健康与社媒共创；Fanka 可用压缩服实穿和跨场景穿搭做可信内容。",
+  "edition": "0128",
+  "date": "2026年11月30日 09:13",
+  "intro": "全球女性运动内容出现慢速力量练习、入门普拉提、青少年运动补剂讨论与冬季户外新场景；Fanka 可将压缩服实穿、运动穿搭和审慎健康表达做成可复用选题。",
   "tags": [
-    "女性力量",
-    "旅行训练",
-    "社媒共创",
-    "运动穿搭",
-    "健康恢复"
+    "慢速力量",
+    "入门普拉提",
+    "女性篮球",
+    "冬季运动",
+    "服饰消费"
   ],
   "top3": [
     {
-      "title": "女性专用负重背心品牌获得战略投资",
-      "comment": "Fanka 可拍负重训练的穿着检查：内衣支撑、压缩裤活动范围、背心与衣物摩擦点，避免把装备写成健康疗效。"
+      "title": "黑五零售数据显示服装也进入实用采购清单",
+      "comment": "Fanka 可把节日内容做成“按训练用途和穿着频次选购”的清单，清楚区分市场总量与品牌自身表现。"
     },
     {
-      "title": "FINNSUL 公布“用户参与促成联名”的社媒案例",
-      "comment": "Fanka 可邀请真实运动社群参与内容选题和试穿反馈，记录合作过程与参与者声音，不把一次案例当成普遍爆款公式。"
+      "title": "运动服饰导购聚焦 Beyond Yoga 的柔软面料套装",
+      "comment": "Fanka 可对比压缩感、柔软度与活动范围，展示同一套装在普拉提、力量训练和日常外出时的实际穿着检查。"
     },
     {
-      "title": "新研究观察围绝经期症状与体重指数的相关性",
-      "comment": "Fanka 可采访中年女性真实运动穿着需求，讨论舒适与活动自由；健康问题请咨询专业人士。"
+      "title": "观察线索：健身视频样本用结果画面引出训练过程",
+      "comment": "Fanka 可改用动作完成度、穿着稳定性等可观察结果开场，再展示真实训练过程，避免夸大身形前后对比。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0127.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0128.html",
   "blog": {
-    "title": "What to Wear for a Hotel Room Workout: A Women's Travel Activewear Guide",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/hotel-room-workout-outfits-women-travel-guide.html",
-    "summary": "由本期酒店房内训练服务发布延展，整理旅行时小空间运动的服装、支撑、打包与换洗检查。"
+    "title": "What to Wear for Slow-Tempo Strength Training: A Women's Fit Guide",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/slow-tempo-strength-training-outfit-guide-women.html",
+    "summary": "由本期慢速力量训练体验延展，整理控制动作节奏时运动内衣、压缩裤与活动范围的穿着检查。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
