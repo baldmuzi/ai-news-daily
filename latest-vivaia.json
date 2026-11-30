@@ -1,33 +1,33 @@
 {
-  "edition": "0131",
-  "date": "2026年11月27日 09:16",
-  "intro": "新研究关注陌生品牌的内容可信度，零售案例提示区分价格与销量增长。官网活动展示当日特惠和尺码导购，可据此检查商品说明、选购路径及优惠条件。",
+  "edition": "0132",
+  "date": "2026年11月30日 09:12",
+  "intro": "黑五初步数据呈现线上消费增长与手机购买的重要性；品牌用长短内容配合导购，促销则需同时观察后续销售。官网案例聚焦尾货额外折扣与每日品类轮换。",
   "tags": [
-    "内容可信",
-    "价量拆分",
-    "品牌故事",
-    "连续浏览",
-    "尺码导购"
+    "黑五实绩",
+    "手机购买",
+    "社媒导购",
+    "促销复盘",
+    "尾货折扣"
   ],
   "top3": [
     {
-      "title": "AI内容增加陌生品牌的购买顾虑",
-      "comment": "66%受访者因AI内容而更谨慎，实物与试穿信息需帮助新客判断。",
+      "title": "美国黑五线上消费增长11%",
+      "comment": "131亿美元为Adobe初步统计；复盘还需拆分售出双数与成交价。",
       "category": "消费与购买行为",
-      "url": "https://www.fticonsulting.com/insights/reports/trust-transition-retail-resiliency-survey-2026-holiday-edition"
+      "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
     },
     {
-      "title": "销售额增长，需要拆开看价格和件数",
-      "comment": "Best Buy电脑均价升约25%、销量下降，活动复盘应识别增长来源。",
-      "category": "价格与渠道",
-      "url": "https://www.modernretail.co/operations/best-buy-customers-undeterred-by-rising-prices/"
+      "title": "短片吸引兴趣，长帖解释商品",
+      "comment": "Levi’s组合节日短片与可购物长帖，可参考内容介绍和选购说明的分工。",
+      "category": "社媒与内容营销",
+      "url": "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/"
     },
     {
-      "title": "黑五专区先按尺码缩小选款范围",
-      "comment": "Peter Sheppard把尺码入口与规则放在列表前，自动折扣仍需清楚说明。",
+      "title": "尾货专区额外八折，退换条件同步展示",
+      "comment": "Rothy’s限时再减20%，Final Sale不可退换，活动范围需清楚区分。",
       "category": "竞品当期活动",
-      "url": "https://www.petersheppard.com.au/collections/black-friday"
+      "url": "https://rothys.com/collections/final-few"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0131.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0132.html"
 }
