@@ -1,33 +1,33 @@
 {
-  "edition": "0128",
-  "date": "2026年11月30日 09:13",
-  "intro": "全球女性运动内容出现慢速力量练习、入门普拉提、青少年运动补剂讨论与冬季户外新场景；Fanka 可将压缩服实穿、运动穿搭和审慎健康表达做成可复用选题。",
+  "edition": "0129",
+  "date": "2026年12月1日 09:11",
+  "intro": "全球女性运动内容出现孕期个体化支持、轻运动服饰新设计与户外消费新报道；Fanka 可将压缩服实穿、可双面穿搭和审慎健康表达转成长期内容。",
   "tags": [
-    "慢速力量",
-    "入门普拉提",
-    "女性篮球",
-    "冬季运动",
-    "服饰消费"
+    "双面运动穿搭",
+    "孕期运动支持",
+    "户外消费",
+    "短视频形式",
+    "身体活动度"
   ],
   "top3": [
     {
-      "title": "黑五零售数据显示服装也进入实用采购清单",
-      "comment": "Fanka 可把节日内容做成“按训练用途和穿着频次选购”的清单，清楚区分市场总量与品牌自身表现。"
+      "title": "服饰制造商提出可双面穿与低冲击层搭方案",
+      "comment": "Fanka 可拍双面裤装的场景切换，实测两面颜色、腰头、支撑和活动范围。"
     },
     {
-      "title": "运动服饰导购聚焦 Beyond Yoga 的柔软面料套装",
-      "comment": "Fanka 可对比压缩感、柔软度与活动范围，展示同一套装在普拉提、力量训练和日常外出时的实际穿着检查。"
+      "title": "孕期运动研究强调分阶段支持与随访",
+      "comment": "Fanka 可做审慎的女性运动教育，提醒先问专业人士，避免医疗用品暗示。"
     },
     {
-      "title": "观察线索：健身视频样本用结果画面引出训练过程",
-      "comment": "Fanka 可改用动作完成度、穿着稳定性等可观察结果开场，再展示真实训练过程，避免夸大身形前后对比。"
+      "title": "人民日报新访谈关注户外运动服务与场景扩展",
+      "comment": "Fanka 可分城市骑行、轻徒步和冬季户外制作穿搭检查清单。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0128.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0129.html",
   "blog": {
-    "title": "What to Wear for Slow-Tempo Strength Training: A Women's Fit Guide",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/slow-tempo-strength-training-outfit-guide-women.html",
-    "summary": "由本期慢速力量训练体验延展，整理控制动作节奏时运动内衣、压缩裤与活动范围的穿着检查。"
+    "title": "Reversible Activewear for Women: A Practical Fit and Styling Guide",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/reversible-activewear-fit-styling-guide-women.html",
+    "summary": "由本期可双面穿运动服饰设计趋势延展，提供 Fanka 双面裤装的选购、穿着检查和跨场景搭配指南。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
