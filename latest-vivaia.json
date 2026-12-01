@@ -1,33 +1,33 @@
 {
-  "edition": "0132",
-  "date": "2026年11月30日 09:12",
-  "intro": "黑五初步数据呈现线上消费增长与手机购买的重要性；品牌用长短内容配合导购，促销则需同时观察后续销售。官网案例聚焦尾货额外折扣与每日品类轮换。",
+  "edition": "0133",
+  "date": "2026年12月1日 09:10",
+  "intro": "鞋履促销出现款式分层，女装品牌计划增加新品备货；固定直播与履约安排提供运营参考。官网案例关注叠加优惠、预算导购及澳洲当季场景。",
   "tags": [
-    "黑五实绩",
-    "手机购买",
-    "社媒导购",
-    "促销复盘",
-    "尾货折扣"
+    "新品备货",
+    "固定直播",
+    "促销分层",
+    "履约选择",
+    "澳洲春夏"
   ],
   "top3": [
     {
-      "title": "美国黑五线上消费增长11%",
-      "comment": "131亿美元为Adobe初步统计；复盘还需拆分售出双数与成交价。",
-      "category": "消费与购买行为",
-      "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
+      "title": "Anthropologie计划加深新品备货",
+      "comment": "Anthropologie计划增加获认可新品备货，提醒将款式与价格问题分开判断。",
+      "category": "竞品经营",
+      "url": "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/"
     },
     {
-      "title": "短片吸引兴趣，长帖解释商品",
-      "comment": "Levi’s组合节日短片与可购物长帖，可参考内容介绍和选购说明的分工。",
+      "title": "固定直播栏目连接日常与活动",
+      "comment": "E.l.f.每周直播五天；固定主持与栏目结构可为持续内容提供参考。",
       "category": "社媒与内容营销",
-      "url": "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/"
+      "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/"
     },
     {
-      "title": "尾货专区额外八折，退换条件同步展示",
-      "comment": "Rothy’s限时再减20%，Final Sale不可退换，活动范围需清楚区分。",
+      "title": "澳洲当季专题从穿着场景出发",
+      "comment": "Peter Sheppard用外出与晚餐穿搭导向商品，再提供尺码和鞋宽筛选。",
       "category": "竞品当期活动",
-      "url": "https://rothys.com/collections/final-few"
+      "url": "https://www.petersheppard.com.au/collections/italian-made-shoes"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0132.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0133.html"
 }
