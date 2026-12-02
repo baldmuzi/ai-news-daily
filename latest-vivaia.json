@@ -1,33 +1,33 @@
 {
-  "edition": "0133",
-  "date": "2026年12月1日 09:10",
-  "intro": "鞋履促销出现款式分层，女装品牌计划增加新品备货；固定直播与履约安排提供运营参考。官网案例关注叠加优惠、预算导购及澳洲当季场景。",
+  "edition": "0134",
+  "date": "2026年12月2日 09:15",
+  "intro": "节日采购尚有余量，渠道货盘与真实使用内容值得细化；官网案例显示，活动正转向圣诞配送截止和聚会选鞋。",
   "tags": [
-    "新品备货",
-    "固定直播",
-    "促销分层",
-    "履约选择",
-    "澳洲春夏"
+    "圣诞余量",
+    "渠道货盘",
+    "员工创作",
+    "用户评价",
+    "到货截止"
   ],
   "top3": [
     {
-      "title": "Anthropologie计划加深新品备货",
-      "comment": "Anthropologie计划增加获认可新品备货，提醒将款式与价格问题分开判断。",
-      "category": "竞品经营",
-      "url": "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/"
+      "title": "礼物采购仍有余量",
+      "comment": "NRF调查中平均59%的采购尚未完成，后续活动可转向选礼与到货信息。",
+      "category": "消费与购买行为",
+      "url": "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend"
     },
     {
-      "title": "固定直播栏目连接日常与活动",
-      "comment": "E.l.f.每周直播五天；固定主持与栏目结构可为持续内容提供参考。",
-      "category": "社媒与内容营销",
-      "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/"
+      "title": "旧季款单独安排渠道",
+      "comment": "Studs用旧季款经营TikTok Shop，为正价货盘与促销库存提供区分思路。",
+      "category": "价格与渠道",
+      "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/"
     },
     {
-      "title": "澳洲当季专题从穿着场景出发",
-      "comment": "Peter Sheppard用外出与晚餐穿搭导向商品，再提供尺码和鞋宽筛选。",
+      "title": "让顾客看清配送截止",
+      "comment": "Rothy’s列出四档圣诞配送截止，选购提示从折扣延伸到到货时间。",
       "category": "竞品当期活动",
-      "url": "https://www.petersheppard.com.au/collections/italian-made-shoes"
+      "url": "https://rothys.com/pages/shipping"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0133.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0134.html"
 }
