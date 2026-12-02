@@ -1,33 +1,33 @@
 {
-  "edition": "0129",
-  "date": "2026年12月1日 09:11",
-  "intro": "全球女性运动内容出现孕期个体化支持、轻运动服饰新设计与户外消费新报道；Fanka 可将压缩服实穿、可双面穿搭和审慎健康表达转成长期内容。",
+  "edition": "0130",
+  "date": "2026年12月2日 09:11",
+  "intro": "全球女性运动内容出现定向赛事、社区阶梯训练与轻量化力量记录的新进展；Fanka 可结合压缩服实穿、城市户外穿搭和审慎健康表达做系列内容。",
   "tags": [
-    "双面运动穿搭",
-    "孕期运动支持",
-    "户外消费",
-    "短视频形式",
-    "身体活动度"
+    "定向运动",
+    "阶梯社群",
+    "力量记录",
+    "女性健康",
+    "运动零售"
   ],
   "top3": [
     {
-      "title": "服饰制造商提出可双面穿与低冲击层搭方案",
-      "comment": "Fanka 可拍双面裤装的场景切换，实测两面颜色、腰头、支撑和活动范围。"
+      "title": "Gymshark 确认迈阿密首家公众健身房开业日期",
+      "comment": "用女性力量课的真实场景，展示运动内衣支撑与压缩裤活动范围。"
     },
     {
-      "title": "孕期运动研究强调分阶段支持与随访",
-      "comment": "Fanka 可做审慎的女性运动教育，提醒先问专业人士，避免医疗用品暗示。"
+      "title": "WHOOP 发布自动识别力量训练动作的新功能",
+      "comment": "做简明训练记录模板，记录动作、组次与真实穿着感受。"
     },
     {
-      "title": "人民日报新访谈关注户外运动服务与场景扩展",
-      "comment": "Fanka 可分城市骑行、轻徒步和冬季户外制作穿搭检查清单。"
+      "title": "瑞典女性运动服品牌 Röhnisch 易主",
+      "comment": "借女性运动服品牌交易，做训练与日常场景的版型检查。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0129.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0130.html",
   "blog": {
-    "title": "Reversible Activewear for Women: A Practical Fit and Styling Guide",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/reversible-activewear-fit-styling-guide-women.html",
-    "summary": "由本期可双面穿运动服饰设计趋势延展，提供 Fanka 双面裤装的选购、穿着检查和跨场景搭配指南。"
+    "title": "What to Wear for Orienteering: A Women’s Park-to-Trail Outfit Guide",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/orienteering-outfit-guide-women-park-trail.html",
+    "summary": "由本期北京公园定向赛的全龄参与报道延展，整理首次定向运动的运动内衣、裤装、鞋与天气检查。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
