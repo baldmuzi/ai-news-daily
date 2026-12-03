@@ -1,33 +1,33 @@
 {
-  "edition": "0130",
-  "date": "2026年12月2日 09:11",
-  "intro": "全球女性运动内容出现定向赛事、社区阶梯训练与轻量化力量记录的新进展；Fanka 可结合压缩服实穿、城市户外穿搭和审慎健康表达做系列内容。",
+  "edition": "0131",
+  "date": "2026年12月3日 09:12",
+  "intro": "全球女性力量训练、轻量挑战与运动服零售出现新变化；Fanka 可用压缩服实穿检查、课程场景和审慎的健康表达，把全球线索转为可用内容。",
   "tags": [
-    "定向运动",
-    "阶梯社群",
-    "力量记录",
-    "女性健康",
-    "运动零售"
+    "女性力量",
+    "门店体验",
+    "轻量挑战",
+    "冬季运动",
+    "训练科技"
   ],
   "top3": [
     {
-      "title": "Gymshark 确认迈阿密首家公众健身房开业日期",
-      "comment": "用女性力量课的真实场景，展示运动内衣支撑与压缩裤活动范围。"
+      "title": "Strava 年度报告显示 Z 世代女性力量记录增长",
+      "comment": "用每周力量与休息日训练卡，展示运动内衣和压缩裤的实穿检查。"
     },
     {
-      "title": "WHOOP 发布自动识别力量训练动作的新功能",
-      "comment": "做简明训练记录模板，记录动作、组次与真实穿着感受。"
+      "title": "Aerie 新旗舰店把 Offline 运动服放上整层",
+      "comment": "拍十分钟试穿检查，记录弯腰、跨步与口袋承载的真实体验。"
     },
     {
-      "title": "瑞典女性运动服品牌 Röhnisch 易主",
-      "comment": "借女性运动服品牌交易，做训练与日常场景的版型检查。"
+      "title": "Karlie Kloss 加入女装品牌 Saisei 参与产品创意",
+      "comment": "从接缝、标签与面料触感切入，做女性运动服细节内容。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0130.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0131.html",
   "blog": {
-    "title": "What to Wear for Orienteering: A Women’s Park-to-Trail Outfit Guide",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/orienteering-outfit-guide-women-park-trail.html",
-    "summary": "由本期北京公园定向赛的全龄参与报道延展，整理首次定向运动的运动内衣、裤装、鞋与天气检查。"
+    "title": "How to Try On Workout Leggings and Sports Bras: A 10-Minute Fit Check",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/how-to-try-on-workout-leggings-and-sports-bras-fit-check.html",
+    "summary": "由本期 Aerie 运动服门店体验报道延展，整理女性选购紧身裤与运动内衣时的动作、支撑和舒适度检查。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
