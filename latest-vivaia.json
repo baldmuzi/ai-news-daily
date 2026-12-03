@@ -1,33 +1,33 @@
 {
-  "edition": "0134",
-  "date": "2026年12月2日 09:15",
-  "intro": "节日采购尚有余量，渠道货盘与真实使用内容值得细化；官网案例显示，活动正转向圣诞配送截止和聚会选鞋。",
+  "edition": "0135",
+  "date": "2026年12月3日 09:12",
+  "intro": "节日经营出现更具体的安排：礼物价位与库存同步调整，幕后内容补充商品故事，会员优惠按阶段展开。关注选品、内容与购买保障之间的配合。",
   "tags": [
-    "圣诞余量",
-    "渠道货盘",
-    "员工创作",
-    "用户评价",
-    "到货截止"
+    "礼物价位",
+    "幕后内容",
+    "客群分化",
+    "会员分档",
+    "节日退货"
   ],
   "top3": [
     {
-      "title": "礼物采购仍有余量",
-      "comment": "NRF调查中平均59%的采购尚未完成，后续活动可转向选礼与到货信息。",
-      "category": "消费与购买行为",
-      "url": "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend"
-    },
-    {
-      "title": "旧季款单独安排渠道",
-      "comment": "Studs用旧季款经营TikTok Shop，为正价货盘与促销库存提供区分思路。",
+      "title": "Signet增加礼物价位备货",
+      "comment": "较低价商品带来小幅销量改善，为礼物预算分组与库存安排提供参考。",
       "category": "价格与渠道",
-      "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/"
+      "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140/"
     },
     {
-      "title": "让顾客看清配送截止",
-      "comment": "Rothy’s列出四档圣诞配送截止，选购提示从折扣延伸到到货时间。",
+      "title": "幕后拍摄成为独立内容任务",
+      "comment": "摄影师近半委托来自幕后拍摄，可用真实过程补充商品说明。",
+      "category": "社媒与内容营销",
+      "url": "https://www.theatlantic.com/technology/2026/12/behind-the-scenes-ai-proof/689602/"
+    },
+    {
+      "title": "Skechers分开两档节日优惠",
+      "comment": "Cozy会员七折与较长期八折分别展示，主推商品和截止日期更明确。",
       "category": "竞品当期活动",
-      "url": "https://rothys.com/pages/shipping"
+      "url": "https://www.skechers.com/m/cozy-edit/"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0134.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0135.html"
 }
