@@ -1,33 +1,33 @@
 {
-  "edition": "0135",
-  "date": "2026年12月3日 09:12",
-  "intro": "节日经营出现更具体的安排：礼物价位与库存同步调整，幕后内容补充商品故事，会员优惠按阶段展开。关注选品、内容与购买保障之间的配合。",
+  "edition": "0136",
+  "date": "2026年12月4日 09:16",
+  "intro": "本期关注正价销售与库存取舍、可回应的顾客沟通，以及会员新品提前购。商品运营可细分促销范围，内容与活动运营可减少选购过程中的信息障碍。",
   "tags": [
-    "礼物价位",
-    "幕后内容",
-    "客群分化",
-    "会员分档",
-    "节日退货"
+    "正价与利润",
+    "顾客对话",
+    "会员提前购",
+    "社区话题",
+    "精准找货"
   ],
   "top3": [
     {
-      "title": "Signet增加礼物价位备货",
-      "comment": "较低价商品带来小幅销量改善，为礼物预算分组与库存安排提供参考。",
+      "title": "Naturalizer销售下滑，利润仍改善",
+      "comment": "管理层强调正价销售与库存管理，促销范围应按款式判断。",
       "category": "价格与渠道",
-      "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140/"
+      "url": "https://stockanalysis.com/stocks/cal/transcripts/748189-q3-2027/"
     },
     {
-      "title": "幕后拍摄成为独立内容任务",
-      "comment": "摄影师近半委托来自幕后拍摄，可用真实过程补充商品说明。",
+      "title": "负责人邮件回应顾客的具体需求",
+      "comment": "Switch按顾客历史提供帮助，把节日触达与真实反馈连接。",
       "category": "社媒与内容营销",
-      "url": "https://www.theatlantic.com/technology/2026/12/behind-the-scenes-ai-proof/689602/"
+      "url": "https://www.modernretail.co/marketing/founders-personal-emails-customer-inboxes-holiday-promos/"
     },
     {
-      "title": "Skechers分开两档节日优惠",
-      "comment": "Cozy会员七折与较长期八折分别展示，主推商品和截止日期更明确。",
+      "title": "Camper新系列设置会员提前购",
+      "comment": "5张新品商品卡均标会员专属，参与资格贯穿选购页面。",
       "category": "竞品当期活动",
-      "url": "https://www.skechers.com/m/cozy-edit/"
+      "url": "https://www.camper.com/en_US/all/shoes/early_access"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0135.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0136.html"
 }
