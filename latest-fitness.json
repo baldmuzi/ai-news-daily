@@ -1,33 +1,33 @@
 {
-  "edition": "0131",
-  "date": "2026年12月3日 09:12",
-  "intro": "全球女性力量训练、轻量挑战与运动服零售出现新变化；Fanka 可用压缩服实穿检查、课程场景和审慎的健康表达，把全球线索转为可用内容。",
+  "edition": "0132",
+  "date": "2026年12月4日 09:17",
+  "intro": "全球女性夜跑、恢复安排与运动服层搭出现新内容；Fanka 可把压缩服实穿检查、可信健康表达和社群陪伴，转成更易参与的创作。",
   "tags": [
-    "女性力量",
-    "门店体验",
-    "轻量挑战",
-    "冬季运动",
-    "训练科技"
+    "女性夜跑",
+    "会员留存",
+    "可信健康",
+    "冬季层搭",
+    "社群体验"
   ],
   "top3": [
     {
-      "title": "Strava 年度报告显示 Z 世代女性力量记录增长",
-      "comment": "用每周力量与休息日训练卡，展示运动内衣和压缩裤的实穿检查。"
+      "title": "全球健身会员报告指出两段流失高风险期",
+      "comment": "38国会员记录提示内容可关注持续运动体验，避免将样本外推到所有女性。"
     },
     {
-      "title": "Aerie 新旗舰店把 Offline 运动服放上整层",
-      "comment": "拍十分钟试穿检查，记录弯腰、跨步与口袋承载的真实体验。"
+      "title": "女性夜跑报道把安全感与运动服细节放在一起",
+      "comment": "用可见度、支撑与口袋检查做夜跑内容，避免把单一装备写成安全保证。"
     },
     {
-      "title": "Karlie Kloss 加入女装品牌 Saisei 参与产品创意",
-      "comment": "从接缝、标签与面料触感切入，做女性运动服细节内容。"
+      "title": "Marie Claire 推出强调核验的女性健康评选",
+      "comment": "以真实使用场景和可核验依据讲清运动服卖点，少用未经证实的效果词。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0131.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0132.html",
   "blog": {
-    "title": "How to Try On Workout Leggings and Sports Bras: A 10-Minute Fit Check",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/how-to-try-on-workout-leggings-and-sports-bras-fit-check.html",
-    "summary": "由本期 Aerie 运动服门店体验报道延展，整理女性选购紧身裤与运动内衣时的动作、支撑和舒适度检查。"
+    "title": "Night Running Outfit Checklist for Women: Visibility, Support, Pockets, and Layers",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/night-running-outfit-checklist-women-visibility-support.html",
+    "summary": "由本期女性夜跑趋势延展，提供可见度、支撑、收纳与分层穿着清单。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
