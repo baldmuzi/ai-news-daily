@@ -1,33 +1,33 @@
 {
-  "edition": "0136",
-  "date": "2026年12月4日 09:16",
-  "intro": "本期关注正价销售与库存取舍、可回应的顾客沟通，以及会员新品提前购。商品运营可细分促销范围，内容与活动运营可减少选购过程中的信息障碍。",
+  "edition": "0137",
+  "date": "2026年12月7日 09:15",
+  "intro": "节日经营需要同时看清渠道迁移、服务时段与内容来源。最新研究显示鞋履支出与线上大盘分化；官网活动进入新一轮品类轮换，参与范围和截止日期需要同步更新。",
   "tags": [
-    "正价与利润",
-    "顾客对话",
-    "会员提前购",
-    "社区话题",
-    "精准找货"
+    "渠道迁移",
+    "服务时段",
+    "自然内容",
+    "品类分化",
+    "优惠轮换"
   ],
   "top3": [
     {
-      "title": "Naturalizer销售下滑，利润仍改善",
-      "comment": "管理层强调正价销售与库存管理，促销范围应按款式判断。",
-      "category": "价格与渠道",
-      "url": "https://stockanalysis.com/stocks/cal/transcripts/748189-q3-2027/"
+      "title": "Torrid关店后约留住一半顾客",
+      "comment": "转向线上同时扩大鞋履，渠道调整仍需衡量顾客能否继续购买。",
+      "category": "竞品经营",
+      "url": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/"
     },
     {
-      "title": "负责人邮件回应顾客的具体需求",
-      "comment": "Switch按顾客历史提供帮助，把节日触达与真实反馈连接。",
+      "title": "自然内容与付费内容表现分化",
+      "comment": "148个奢侈品牌的十月VIT走势不同，内容复盘应区分来源。",
       "category": "社媒与内容营销",
-      "url": "https://www.modernretail.co/marketing/founders-personal-emails-customer-inboxes-holiday-promos/"
+      "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-dior-chanel-cultural-relevance-2027/"
     },
     {
-      "title": "Camper新系列设置会员提前购",
-      "comment": "5张新品商品卡均标会员专属，参与资格贯穿选购页面。",
+      "title": "Skechers第二波转向运动鞋服",
+      "comment": "会员七折改推Athletic指定款至12月8日，页面与规则同步换阶段。",
       "category": "竞品当期活动",
-      "url": "https://www.camper.com/en_US/all/shoes/early_access"
+      "url": "https://www.skechers.com/m/athletic-edit/"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0136.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0137.html"
 }
