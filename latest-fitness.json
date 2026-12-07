@@ -1,33 +1,33 @@
 {
-  "edition": "0132",
-  "date": "2026年12月4日 09:17",
-  "intro": "全球女性夜跑、恢复安排与运动服层搭出现新内容；Fanka 可把压缩服实穿检查、可信健康表达和社群陪伴，转成更易参与的创作。",
+  "edition": "0133",
+  "date": "2026年12月7日 09:16",
+  "intro": "全球女性运动内容转向实用穿搭、赛场科技与训练细节；Fanka 可用可核验的压缩服体验、女性教练故事和跨场景运动穿搭，回应本期新变化。",
   "tags": [
-    "女性夜跑",
-    "会员留存",
-    "可信健康",
-    "冬季层搭",
-    "社群体验"
+    "冬季运动穿搭",
+    "女性运动职业",
+    "单侧力量",
+    "赛事科技",
+    "运动内容合作"
   ],
   "top3": [
     {
-      "title": "全球健身会员报告指出两段流失高风险期",
-      "comment": "38国会员记录提示内容可关注持续运动体验，避免将样本外推到所有女性。"
+      "title": "冬季 leggings 从运动单品进入正式穿搭",
+      "comment": "冬季 leggings 进入日常造型；内容应区分时装穿法与真实运动性能。"
     },
     {
-      "title": "女性夜跑报道把安全感与运动服细节放在一起",
-      "comment": "用可见度、支撑与口袋检查做夜跑内容，避免把单一装备写成安全保证。"
+      "title": "女性理疗师讲述 F1 维修团队的身心准备",
+      "comment": "女性理疗师展示赛场幕后准备，可讲热身、活动度与真实职业故事。"
     },
     {
-      "title": "Marie Claire 推出强调核验的女性健康评选",
-      "comment": "以真实使用场景和可核验依据讲清运动服卖点，少用未经证实的效果词。"
+      "title": "深圳马拉松把可穿戴设备嵌入赛事叙事",
+      "comment": "赛事科技赞助提供内容结构，产品表达须与可验证使用场景相连。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0132.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0133.html",
   "blog": {
-    "title": "Night Running Outfit Checklist for Women: Visibility, Support, Pockets, and Layers",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/night-running-outfit-checklist-women-visibility-support.html",
-    "summary": "由本期女性夜跑趋势延展，提供可见度、支撑、收纳与分层穿着清单。"
+    "title": "What to Wear for Single-Leg Strength Training: A Women’s Balance and Fit Guide",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/single-leg-strength-training-outfit-guide-women.html",
+    "summary": "由本期单侧壶铃训练指南延展，整理压缩裤、运动内衣与单腿动作的实穿检查。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
