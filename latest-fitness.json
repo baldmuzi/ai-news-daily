@@ -1,33 +1,33 @@
 {
-  "edition": "0133",
-  "date": "2026年12月7日 09:16",
-  "intro": "全球女性运动内容转向实用穿搭、赛场科技与训练细节；Fanka 可用可核验的压缩服体验、女性教练故事和跨场景运动穿搭，回应本期新变化。",
+  "edition": "0134",
+  "date": "2026年12月8日 09:11",
+  "intro": "全球女性运动与健康内容出现适应性训练、腕上记录和线下社群的新切口；Fanka 可把压缩服实穿、运动穿搭与可信的参与体验连起来。",
   "tags": [
-    "冬季运动穿搭",
-    "女性运动职业",
-    "单侧力量",
-    "赛事科技",
-    "运动内容合作"
+    "适应性运动",
+    "女性健康内容",
+    "腕上训练",
+    "运动社群",
+    "压缩服渠道"
   ],
   "top3": [
     {
-      "title": "冬季 leggings 从运动单品进入正式穿搭",
-      "comment": "冬季 leggings 进入日常造型；内容应区分时装穿法与真实运动性能。"
+      "title": "2XU 在北美增设机构业务负责人",
+      "comment": "2XU 调整北美渠道团队；Fanka 可拆解机构合作场景，避免推断销售。"
     },
     {
-      "title": "女性理疗师讲述 F1 维修团队的身心准备",
-      "comment": "女性理疗师展示赛场幕后准备，可讲热身、活动度与真实职业故事。"
+      "title": "女性健康编辑提出适应性运动与恢复议题",
+      "comment": "女性健康专题关注适应性训练和休息日，可做不同难度与穿着检查。"
     },
     {
-      "title": "深圳马拉松把可穿戴设备嵌入赛事叙事",
-      "comment": "赛事科技赞助提供内容结构，产品表达须与可验证使用场景相连。"
+      "title": "中国冰雪营销报道聚焦场景与产品共创",
+      "comment": "冰雪营销分析强调场景共创，可拍真实层搭体验而非借势热度。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0133.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0134.html",
   "blog": {
-    "title": "What to Wear for Single-Leg Strength Training: A Women’s Balance and Fit Guide",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/single-leg-strength-training-outfit-guide-women.html",
-    "summary": "由本期单侧壶铃训练指南延展，整理压缩裤、运动内衣与单腿动作的实穿检查。"
+    "title": "Phone-Free Gym Workout Outfit Guide for Women: Support, Fit, and Fewer Distractions",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/phone-free-gym-workout-outfit-guide-women.html",
+    "summary": "由本期腕上训练应用发布延展，整理不带手机训练时压缩裤、运动内衣与随身物品的实穿清单。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
