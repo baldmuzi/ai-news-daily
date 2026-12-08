@@ -1,33 +1,33 @@
 {
-  "edition": "0137",
-  "date": "2026年12月7日 09:15",
-  "intro": "节日经营需要同时看清渠道迁移、服务时段与内容来源。最新研究显示鞋履支出与线上大盘分化；官网活动进入新一轮品类轮换，参与范围和截止日期需要同步更新。",
+  "edition": "0138",
+  "date": "2026年12月8日 09:14",
+  "intro": "节日配送增加附近门店选项，品牌尝试以互换赠品接触相近客群；选鞋讨论与社媒研究提醒，内容要说明具体适配条件。官网案例关注会员专场的价格展示。",
   "tags": [
-    "渠道迁移",
-    "服务时段",
-    "自然内容",
-    "品类分化",
-    "优惠轮换"
+    "附近门店",
+    "互换赠品",
+    "春季货盘",
+    "鞋宽说明",
+    "会员价格"
   ],
   "top3": [
     {
-      "title": "Torrid关店后约留住一半顾客",
-      "comment": "转向线上同时扩大鞋履，渠道调整仍需衡量顾客能否继续购买。",
-      "category": "竞品经营",
-      "url": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/"
+      "title": "附近门店成为节日配送货源",
+      "comment": "Uber与Leap接入近50家门店，配送选择也需要同步说明库存与售后。",
+      "category": "价格与渠道",
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Eats-and-Leap-Partner-to-Bring-Exclusive-Access-to-More-than-20-Premium-Fashion-Accessories-and-Lifestyle-Brands-to-On-Demand-Delivery/default.aspx"
     },
     {
-      "title": "自然内容与付费内容表现分化",
-      "comment": "148个奢侈品牌的十月VIT走势不同，内容复盘应区分来源。",
+      "title": "轮播图适合分步解释选鞋问题",
+      "comment": "Metricool样本中轮播互动高于单图，可参考其分步内容形式并另看进站表现。",
       "category": "社媒与内容营销",
-      "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-dior-chanel-cultural-relevance-2027/"
+      "url": "https://metricool.com/social-media-study/"
     },
     {
-      "title": "Skechers第二波转向运动鞋服",
-      "comment": "会员七折改推Athletic指定款至12月8日，页面与规则同步换阶段。",
+      "title": "会员专场把两种价格同时展示",
+      "comment": "Camper指定款会员最高减40%，商品卡提前说明普通价、会员价与资格。",
       "category": "竞品当期活动",
-      "url": "https://www.skechers.com/m/athletic-edit/"
+      "url": "https://www.camper.com/en_US/all/shoes/private_sale_all"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0137.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0138.html"
 }
