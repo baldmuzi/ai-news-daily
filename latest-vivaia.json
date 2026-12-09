@@ -1,33 +1,33 @@
 {
-  "edition": "0138",
-  "date": "2026年12月8日 09:14",
-  "intro": "节日配送增加附近门店选项，品牌尝试以互换赠品接触相近客群；选鞋讨论与社媒研究提醒，内容要说明具体适配条件。官网案例关注会员专场的价格展示。",
+  "edition": "0139",
+  "date": "2026年12月9日 09:19",
+  "intro": "英国节日调查显示线上采购仍占主要支出，鞋履品牌重新取舍品类与陈列；达人内容提前铺垫，澳洲配送截止临近，值得同步检查商品说明与到货提示。",
   "tags": [
-    "附近门店",
-    "互换赠品",
-    "春季货盘",
-    "鞋宽说明",
-    "会员价格"
+    "线上礼购",
+    "品类取舍",
+    "场景陈列",
+    "达人排期",
+    "澳洲配送"
   ],
   "top3": [
     {
-      "title": "附近门店成为节日配送货源",
-      "comment": "Uber与Leap接入近50家门店，配送选择也需要同步说明库存与售后。",
-      "category": "价格与渠道",
-      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Eats-and-Leap-Partner-to-Bring-Exclusive-Access-to-More-than-20-Premium-Fashion-Accessories-and-Lifestyle-Brands-to-On-Demand-Delivery/default.aspx"
+      "title": "英国圣诞预算趋稳，线上采购占64%",
+      "comment": "PwC调查中送货与自提合计占64%，礼物页需同时回答预算、尺码与到货问题。",
+      "category": "消费与购买行为",
+      "url": "https://www.pwc.co.uk/press-room/press-releases/research-commentary/2026/festive-spend-forecast-to-remain-flat-at-p22-7bn-as-cost-of-livi.html"
     },
     {
-      "title": "轮播图适合分步解释选鞋问题",
-      "comment": "Metricool样本中轮播互动高于单图，可参考其分步内容形式并另看进站表现。",
-      "category": "社媒与内容营销",
-      "url": "https://metricool.com/social-media-study/"
+      "title": "Lululemon计划退出鞋履业务",
+      "comment": "退出计划指向明年上半年；新品类评审需明确购买理由与库存、售后投入。",
+      "category": "竞品经营",
+      "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/"
     },
     {
-      "title": "会员专场把两种价格同时展示",
-      "comment": "Camper指定款会员最高减40%，商品卡提前说明普通价、会员价与资格。",
+      "title": "澳洲部分地区配送12月10日截止",
+      "comment": "Bared按地区及配送方式列时间表，节日提醒应优先覆盖最早截止地区。",
       "category": "竞品当期活动",
-      "url": "https://www.camper.com/en_US/all/shoes/private_sale_all"
+      "url": "https://baredfootwear.com/au/"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0138.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0139.html"
 }
