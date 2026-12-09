@@ -1,33 +1,33 @@
 {
-  "edition": "0134",
-  "date": "2026年12月8日 09:11",
-  "intro": "全球女性运动与健康内容出现适应性训练、腕上记录和线下社群的新切口；Fanka 可把压缩服实穿、运动穿搭与可信的参与体验连起来。",
+  "edition": "0135",
+  "date": "2026年12月9日 09:17",
+  "intro": "全球女性运动正在连接力量训练、恢复体验与更灵活的健身消费；Fanka 可用压缩服实穿和真实场景，把新变化转化为可信内容。",
   "tags": [
-    "适应性运动",
-    "女性健康内容",
-    "腕上训练",
-    "运动社群",
-    "压缩服渠道"
+    "女性力量课",
+    "健身消费",
+    "恢复体验",
+    "运动美妆",
+    "健康日常"
   ],
   "top3": [
     {
-      "title": "2XU 在北美增设机构业务负责人",
-      "comment": "2XU 调整北美渠道团队；Fanka 可拆解机构合作场景，避免推断销售。"
+      "title": "女性专属力量工作室 LiftHER 联手 Nike Strength",
+      "comment": "以“第一次进力量区”为题，拍动作前的运动内衣、裤腰和活动范围检查，邀请真实新手讲体验，不把品牌计划写成普遍需求"
     },
     {
-      "title": "女性健康编辑提出适应性运动与恢复议题",
-      "comment": "女性健康专题关注适应性训练和休息日，可做不同难度与穿着检查。"
+      "title": "美国健身单次课价格涨幅高于长期会员",
+      "comment": "把“按次体验还是长期订阅”做成女性尝试新运动的内容决策题，搭配一套适用多课程的 Fanka 服装清单。"
     },
     {
-      "title": "中国冰雪营销报道聚焦场景与产品共创",
-      "comment": "冰雪营销分析强调场景共创，可拍真实层搭体验而非借势热度。"
+      "title": "Flo Health 推出女性健康年度回顾",
+      "comment": "尝试“我的运动一年”可填写模板，让用户自选记录休息与活动感受；压缩服只展示穿着场景，避免给出医学建议。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0134.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0135.html",
   "blog": {
-    "title": "Phone-Free Gym Workout Outfit Guide for Women: Support, Fit, and Fewer Distractions",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/phone-free-gym-workout-outfit-guide-women.html",
-    "summary": "由本期腕上训练应用发布延展，整理不带手机训练时压缩裤、运动内衣与随身物品的实穿清单。"
+    "title": "What to Wear to Your First Women’s Strength Class: A Practical Fit Guide",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/what-to-wear-to-a-womens-strength-class.html",
+    "summary": "由本期女性专属力量训练工作室与 Nike Strength 合作延展，整理首次参加力量课的服装与动作适配清单。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
