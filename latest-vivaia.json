@@ -1,33 +1,33 @@
 {
-  "edition": "0139",
-  "date": "2026年12月9日 09:19",
-  "intro": "英国节日调查显示线上采购仍占主要支出，鞋履品牌重新取舍品类与陈列；达人内容提前铺垫，澳洲配送截止临近，值得同步检查商品说明与到货提示。",
+  "edition": "0140",
+  "date": "2026年12月10日 09:16",
+  "intro": "本期关注退货原因、已有衣橱与新商品的搭配，以及AI导购中的付款确认。圣诞内容可补充真实开箱，官网活动则需把组合价格、退换限制和预售时间讲清楚。",
   "tags": [
-    "线上礼购",
-    "品类取舍",
-    "场景陈列",
-    "达人排期",
-    "澳洲配送"
+    "退货原因",
+    "衣橱搭配",
+    "支付确认",
+    "开箱内容",
+    "组合选鞋"
   ],
   "top3": [
     {
-      "title": "英国圣诞预算趋稳，线上采购占64%",
-      "comment": "PwC调查中送货与自提合计占64%，礼物页需同时回答预算、尺码与到货问题。",
-      "category": "消费与购买行为",
-      "url": "https://www.pwc.co.uk/press-room/press-releases/research-commentary/2026/festive-spend-forecast-to-remain-flat-at-p22-7bn-as-cost-of-livi.html"
-    },
-    {
-      "title": "Lululemon计划退出鞋履业务",
-      "comment": "退出计划指向明年上半年；新品类评审需明确购买理由与库存、售后投入。",
+      "title": "J.Jill补充合身说明应对线上退货",
+      "comment": "线上退货增加，品牌完善商品信息；可按退货原因补齐选码与场景说明。",
       "category": "竞品经营",
-      "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/"
+      "url": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/"
     },
     {
-      "title": "澳洲部分地区配送12月10日截止",
-      "comment": "Bared按地区及配送方式列时间表，节日提醒应优先覆盖最早截止地区。",
+      "title": "开箱互动与礼物指南表现不同",
+      "comment": "Instagram研究中开箱互动中位数较高，节日内容可补充收到后的真实体验。",
+      "category": "社媒与内容营销",
+      "url": "https://www.upfluence.com/research/christmas-marketing-campaigns-2026/"
+    },
+    {
+      "title": "Vessi两双150美元，不退不换",
+      "comment": "双鞋专区允许分别选款色尺码，组合价与售后限制需要同时呈现。",
       "category": "竞品当期活动",
-      "url": "https://baredfootwear.com/au/"
+      "url": "https://vessi.com/pages/boardwalk-bundle"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0139.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0140.html"
 }
