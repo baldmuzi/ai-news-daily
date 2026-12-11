@@ -1,33 +1,33 @@
 {
-  "edition": "0140",
-  "date": "2026年12月10日 09:16",
-  "intro": "本期关注退货原因、已有衣橱与新商品的搭配，以及AI导购中的付款确认。圣诞内容可补充真实开箱，官网活动则需把组合价格、退换限制和预售时间讲清楚。",
+  "edition": "0141",
+  "date": "2026年12月11日 13:49",
+  "intro": "美国女鞋价格仍高于去年，经典款与新品的销售空间需要重新分配。内容案例关注真实使用故事，官网活动则把送礼选择、价格和退货条件放进同一选购过程。",
   "tags": [
-    "退货原因",
-    "衣橱搭配",
-    "支付确认",
-    "开箱内容",
-    "组合选鞋"
+    "女鞋价格",
+    "经典款供给",
+    "商品故事",
+    "送礼选择",
+    "退货区间"
   ],
   "top3": [
     {
-      "title": "J.Jill补充合身说明应对线上退货",
-      "comment": "线上退货增加，品牌完善商品信息；可按退货原因补齐选码与场景说明。",
-      "category": "竞品经营",
-      "url": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/"
+      "title": "美国女鞋价格同比上涨3.7%",
+      "comment": "11月环比回落但仍高于去年，活动复盘应分开看成交价与售出双数。",
+      "category": "价格与渠道",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
     },
     {
-      "title": "开箱互动与礼物指南表现不同",
-      "comment": "Instagram研究中开箱互动中位数较高，节日内容可补充收到后的真实体验。",
+      "title": "商品售出后，使用故事仍可继续传播",
+      "comment": "StockX把衣橱故事拆成短视频，内容排期可以超出单次发售。",
       "category": "社媒与内容营销",
-      "url": "https://www.upfluence.com/research/christmas-marketing-campaigns-2026/"
+      "url": "https://www.glossy.co/fashion/fashion-briefing-how-stockx-is-turning-the-closet-sale-into-a-recurring-source-of-engagement/"
     },
     {
-      "title": "Vessi两双150美元，不退不换",
-      "comment": "双鞋专区允许分别选款色尺码，组合价与售后限制需要同时呈现。",
+      "title": "Prada以贺卡选择连接礼物推荐",
+      "comment": "选送礼对象、祝福语与邮票后进入商品，互动可以帮助顾客缩小选择。",
       "category": "竞品当期活动",
-      "url": "https://vessi.com/pages/boardwalk-bundle"
+      "url": "https://www.prada.com/us/en/holiday-experience.html"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0140.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0141.html"
 }
