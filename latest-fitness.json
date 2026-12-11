@@ -1,33 +1,33 @@
 {
-  "edition": "0136",
-  "date": "2026年12月10日 09:12",
-  "intro": "全球女性运动与户外消费出现多课程预订、轻量身心练习和极简功能穿搭的新线索；Fanka 可用压缩服实穿检查与可信短视频回应。",
+  "edition": "0137",
+  "date": "2026年12月11日 13:43",
+  "intro": "全球女性运动内容出现社群健身数据、熟龄训练节奏与实穿检验的新事实；Fanka 可用压缩服穿搭、真实动作测试和线下参与故事回应。",
   "tags": [
-    "多元运动",
-    "身心练习",
-    "户外零售",
-    "徒手训练",
-    "社媒对照"
+    "社群课程",
+    "熟龄运动",
+    "实穿检验",
+    "功能面料",
+    "短视频示范"
   ],
   "top3": [
     {
-      "title": "ClassPass 年度数据：力量课升至第二，运动选择更丰富",
-      "comment": "用“同一周尝试不同课程”作内容系列，对比运动内衣支撑、裤腰稳定性和换装需求；不将平台预订推断为全体女性偏好。"
+      "title": "精品健身平台的带朋友上课预订同比增长",
+      "comment": "做“带朋友体验一堂课”的真实内容，记录两人的运动穿搭和课后感受；不要将平台增长解释为全球健身消费的普遍变化。"
     },
     {
-      "title": "中文户外零售观察：Goldwin 用低标识与功能美学叙事",
-      "comment": "做“城市到轻户外”服装细节对照，展示 Fanka 压缩裤的剪裁、活动范围与面料信息，避免复制高端户外销量叙事。"
+      "title": "Oner Active 实穿报道把运动内衣支撑与动作场景分开",
+      "comment": "Fanka 可做“同一套衣服换三种动作”的运动内衣与压缩裤检查，分别展示覆盖度、长度和活动范围，避免由一次试穿"
     },
     {
-      "title": "晨间 somatic movement 被做成七个可跟练动作",
-      "comment": "用“起床后先感受身体”拍温和跟练，展示服装在伸展、蹲起时的舒适度，不承诺缓解疼痛或治疗焦虑。"
+      "title": "中文户外服饰报道聚焦场景、面料和设计协同",
+      "comment": "把 Fanka 压缩服的面料、剪裁与城市到轻户外的穿着场景拍成细节对照，明确产品实际适用范围，不套用行业整体销"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0136.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0137.html",
   "blog": {
-    "title": "What to Wear for Floor-Based Bodyweight Workouts: A Women’s Fit Checklist",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/floor-based-bodyweight-workout-outfit-fit-check-women.html",
-    "summary": "由本期五动作徒手训练指南延展，整理地面支撑、俯卧撑与伸展时的运动服实穿检查。"
+    "title": "What to Wear to a Pole Fitness Class: Grip, Coverage, and Layers",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/what-to-wear-to-a-pole-fitness-class-grip-coverage-layers.html",
+    "summary": "由本期运动服实穿报道延展，讲清钢管健身课的抓握、覆盖度与课前课后层搭。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
