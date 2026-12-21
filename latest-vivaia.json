@@ -1,33 +1,33 @@
 {
-  "edition": "0141",
-  "date": "2026年12月11日 13:49",
-  "intro": "美国女鞋价格仍高于去年，经典款与新品的销售空间需要重新分配。内容案例关注真实使用故事，官网活动则把送礼选择、价格和退货条件放进同一选购过程。",
+  "edition": "0142",
+  "date": "2026年12月21日 09:45",
+  "intro": "节日购物更重预算与商品价值，达人内容需要兼顾真实表达与品牌识别。官网案例关注配送截止后的礼卡选择、限期免邮，以及让顾客直接看清用码价格。",
   "tags": [
-    "女鞋价格",
-    "经典款供给",
-    "商品故事",
-    "送礼选择",
-    "退货区间"
+    "送礼预算",
+    "品牌识别",
+    "一次性礼盒",
+    "礼卡加值",
+    "用码价格"
   ],
   "top3": [
     {
-      "title": "美国女鞋价格同比上涨3.7%",
-      "comment": "11月环比回落但仍高于去年，活动复盘应分开看成交价与售出双数。",
-      "category": "价格与渠道",
-      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+      "title": "澳洲中年送礼者更常考虑先买后付",
+      "comment": "35–54岁群体计划使用比例升至26%，礼物页应清楚呈现总价与付款条件。",
+      "category": "消费与购买行为",
+      "url": "https://www.monash.edu/newsroom/news/2026/from-ai-to-credit-cards-how-aussies-are-shopping-differently-this-christmas"
     },
     {
-      "title": "商品售出后，使用故事仍可继续传播",
-      "comment": "StockX把衣橱故事拆成短视频，内容排期可以超出单次发售。",
+      "title": "达人内容保留真实表达与品牌识别",
+      "comment": "品牌按知名度调整合作要求，可用商品画面帮助观众记住鞋款与品牌。",
       "category": "社媒与内容营销",
-      "url": "https://www.glossy.co/fashion/fashion-briefing-how-stockx-is-turning-the-closet-sale-into-a-recurring-source-of-engagement/"
+      "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/"
     },
     {
-      "title": "Prada以贺卡选择连接礼物推荐",
-      "comment": "选送礼对象、祝福语与邮票后进入商品，互动可以帮助顾客缩小选择。",
+      "title": "Bared用加值礼卡接续节日送礼",
+      "comment": "三档礼卡增加面值并预约发送，实物配送截止后仍可提供明确的送礼选择。",
       "category": "竞品当期活动",
-      "url": "https://www.prada.com/us/en/holiday-experience.html"
+      "url": "https://baredfootwear.com/au/products/holiday-gift-card"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0141.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0142.html"
 }
