@@ -1,33 +1,33 @@
 {
-  "edition": "0137",
-  "date": "2026年12月11日 13:43",
-  "intro": "全球女性运动内容出现社群健身数据、熟龄训练节奏与实穿检验的新事实；Fanka 可用压缩服穿搭、真实动作测试和线下参与故事回应。",
+  "edition": "0138",
+  "date": "2026年12月21日 09:42",
+  "intro": "全球女性运动新素材聚焦冬季就近锻炼、赛事参与、复合课程与户外生活；Fanka 可用压缩服实穿、分层穿搭和审慎健康内容回应。",
   "tags": [
-    "社群课程",
-    "熟龄运动",
-    "实穿检验",
-    "功能面料",
-    "短视频示范"
+    "冬季室内运动",
+    "女性体能赛",
+    "复合课程",
+    "轻户外生活",
+    "健康内容"
   ],
   "top3": [
     {
-      "title": "精品健身平台的带朋友上课预订同比增长",
-      "comment": "做“带朋友体验一堂课”的真实内容，记录两人的运动穿搭和课后感受；不要将平台增长解释为全球健身消费的普遍变化。"
+      "title": "冬季公共场馆与家门口课程降低运动参与门槛",
+      "comment": "做“冷天出门到室内开练”的穿搭短片，展示压缩裤、运动内衣及外搭如何随场馆温度调整。"
     },
     {
-      "title": "Oner Active 实穿报道把运动内衣支撑与动作场景分开",
-      "comment": "Fanka 可做“同一套衣服换三种动作”的运动内衣与压缩裤检查，分别展示覆盖度、长度和活动范围，避免由一次试穿"
+      "title": "DEKA 世界锦标赛参赛者中女性占 52%",
+      "comment": "邀请女性参赛者讲训练和衣着检查，用真实动作展示压缩裤活动范围与运动内衣支撑，不把单场数据说成全球趋势。"
     },
     {
-      "title": "中文户外服饰报道聚焦场景、面料和设计协同",
-      "comment": "把 Fanka 压缩服的面料、剪裁与城市到轻户外的穿着场景拍成细节对照，明确产品实际适用范围，不套用行业整体销"
+      "title": "新精品课程把力量、平衡、活动度与恢复放在同一空间",
+      "comment": "以“同一堂课的五种动作”做穿着检查，区分运动内衣支撑、裤腰稳定与课后换装，不承诺恢复效果。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0137.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0138.html",
   "blog": {
-    "title": "What to Wear to a Pole Fitness Class: Grip, Coverage, and Layers",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/what-to-wear-to-a-pole-fitness-class-grip-coverage-layers.html",
-    "summary": "由本期运动服实穿报道延展，讲清钢管健身课的抓握、覆盖度与课前课后层搭。"
+    "title": "Winter Indoor Workout Outfit Guide: From Cold Commute to Warm Studio",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/winter-indoor-workout-outfit-guide-cold-commute-warm-studio.html",
+    "summary": "由本期冬季公共健身场馆报道延展，整理寒冷通勤到温暖室内课程的分层穿搭与实穿检查。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
