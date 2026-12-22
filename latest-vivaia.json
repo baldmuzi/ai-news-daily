@@ -1,33 +1,33 @@
 {
-  "edition": "0142",
-  "date": "2026年12月21日 09:45",
-  "intro": "节日购物更重预算与商品价值，达人内容需要兼顾真实表达与品牌识别。官网案例关注配送截止后的礼卡选择、限期免邮，以及让顾客直接看清用码价格。",
+  "edition": "0143",
+  "date": "2026年12月22日 09:16",
+  "intro": "节后购物预算、45岁女性客群与达人观看指标带来新参考。官网活动转向到店自提、公开促销和澳洲季末降价，重点是把资格、价格与取货条件说清楚。",
   "tags": [
-    "送礼预算",
-    "品牌识别",
-    "一次性礼盒",
-    "礼卡加值",
-    "用码价格"
+    "节后预算",
+    "中年客群",
+    "有效观看",
+    "渠道组合",
+    "到店自提"
   ],
   "top3": [
     {
-      "title": "澳洲中年送礼者更常考虑先买后付",
-      "comment": "35–54岁群体计划使用比例升至26%，礼物页应清楚呈现总价与付款条件。",
+      "title": "澳洲节礼日参与者预算升至486澳元",
+      "comment": "35%计划参加促销，预算差异提示节后专题应按实际售价组织。",
       "category": "消费与购买行为",
-      "url": "https://www.monash.edu/newsroom/news/2026/from-ai-to-credit-cards-how-aussies-are-shopping-differently-this-christmas"
+      "url": "https://www.finder.com.au/news/boxing-day-bounce-back-2026"
     },
     {
-      "title": "达人内容保留真实表达与品牌识别",
-      "comment": "品牌按知名度调整合作要求，可用商品画面帮助观众记住鞋款与品牌。",
+      "title": "Elemis围绕45岁女性选择合作场景",
+      "comment": "品牌以同龄创作者与半年驻点匹配客群，提供有限期体验合作的参考。",
       "category": "社媒与内容营销",
-      "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/"
+      "url": "https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/"
     },
     {
-      "title": "Bared用加值礼卡接续节日送礼",
-      "comment": "三档礼卡增加面值并预约发送，实物配送截止后仍可提供明确的送礼选择。",
+      "title": "Skechers以自提优惠接续圣诞选购",
+      "comment": "指定款到店自提减15%至12月24日，优惠与取货方式直接绑定。",
       "category": "竞品当期活动",
-      "url": "https://baredfootwear.com/au/products/holiday-gift-card"
+      "url": "https://www.skechers.com/m/sitewide-offer/?prefn1=gender&prefv1=W"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0142.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0143.html"
 }
