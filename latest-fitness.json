@@ -1,33 +1,33 @@
 {
-  "edition": "0138",
-  "date": "2026年12月21日 09:42",
-  "intro": "全球女性运动新素材聚焦冬季就近锻炼、赛事参与、复合课程与户外生活；Fanka 可用压缩服实穿、分层穿搭和审慎健康内容回应。",
+  "edition": "0139",
+  "date": "2026年12月22日 09:14",
+  "intro": "全球女性运动新变化聚焦社群课程、运动员母职支持、创作者合作与冬季装备零售；Fanka 可用压缩服实穿和场景化穿搭做可信内容。",
   "tags": [
-    "冬季室内运动",
-    "女性体能赛",
-    "复合课程",
-    "轻户外生活",
-    "健康内容"
+    "社群团课",
+    "女性运动支持",
+    "健身创作者",
+    "冬季运动装备",
+    "力量与恢复"
   ],
   "top3": [
     {
-      "title": "冬季公共场馆与家门口课程降低运动参与门槛",
-      "comment": "做“冷天出门到室内开练”的穿搭短片，展示压缩裤、运动内衣及外搭如何随场馆温度调整。"
+      "title": "Sweatpals 数据显示周末团课更像社交计划",
+      "comment": "拍“和朋友上周末团课”短片，演示压缩裤活动范围、内衣支撑及课后外搭。"
     },
     {
-      "title": "DEKA 世界锦标赛参赛者中女性占 52%",
-      "comment": "邀请女性参赛者讲训练和衣着检查，用真实动作展示压缩裤活动范围与运动内衣支撑，不把单场数据说成全球趋势。"
+      "title": "美国女子排球联赛新增母乳运输与托育合作",
+      "comment": "访谈女性运动员训练外的照护支持，把产品放进真实训练场景。"
     },
     {
-      "title": "新精品课程把力量、平衡、活动度与恢复放在同一空间",
-      "comment": "以“同一堂课的五种动作”做穿着检查，区分运动内衣支撑、裤腰稳定与课后换装，不承诺恢复效果。"
+      "title": "Collabstr 平台数据显示健身创作者合作预算较高",
+      "comment": "请不同体量的女性教练实测压缩服，公开合作标识并复盘内容反馈。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0138.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0139.html",
   "blog": {
-    "title": "Winter Indoor Workout Outfit Guide: From Cold Commute to Warm Studio",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/winter-indoor-workout-outfit-guide-cold-commute-warm-studio.html",
-    "summary": "由本期冬季公共健身场馆报道延展，整理寒冷通勤到温暖室内课程的分层穿搭与实穿检查。"
+    "title": "What to Wear From a Weekend Group Fitness Class to Brunch: A Women’s Outfit Guide",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/weekend-group-fitness-class-to-brunch-outfit-guide-women.html",
+    "summary": "由本期 Sweatpals 社群课程预订数据延展，整理周末团课到聚会的实穿、换装与压缩裤搭配。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
