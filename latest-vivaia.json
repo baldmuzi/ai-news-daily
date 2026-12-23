@@ -1,33 +1,33 @@
 {
-  "edition": "0143",
-  "date": "2026年12月22日 09:16",
-  "intro": "节后购物预算、45岁女性客群与达人观看指标带来新参考。官网活动转向到店自提、公开促销和澳洲季末降价，重点是把资格、价格与取货条件说清楚。",
+  "edition": "0144",
+  "date": "2026年12月23日 09:52",
+  "intro": "节前选鞋，尺码有货和礼物退换会影响购买决定。Zalando测试按库存排序，澳洲节礼日促销则提醒运营核对优惠期限与实际到手价。",
   "tags": [
-    "节后预算",
-    "中年客群",
-    "有效观看",
-    "渠道组合",
-    "到店自提"
+    "尺码库存",
+    "促销期限",
+    "节日网购",
+    "购物车出价",
+    "收礼人退换"
   ],
   "top3": [
     {
-      "title": "澳洲节礼日参与者预算升至486澳元",
-      "comment": "35%计划参加促销，预算差异提示节后专题应按实际售价组织。",
-      "category": "消费与购买行为",
-      "url": "https://www.finder.com.au/news/boxing-day-bounce-back-2026"
+      "title": "先展示顾客尺码有货的款色",
+      "comment": "Zalando测试中加购量相对增加4%，可先排查缺码颜色是否占据推荐位。",
+      "category": "竞品经营",
+      "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling/"
     },
     {
-      "title": "Elemis围绕45岁女性选择合作场景",
-      "comment": "品牌以同龄创作者与半年驻点匹配客群，提供有限期体验合作的参考。",
-      "category": "社媒与内容营销",
-      "url": "https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/"
+      "title": "促销倒计时要与实际价格一致",
+      "comment": "澳洲商家折扣延续到截止日后，已缴罚款。跨年连促应先核对同款价格。",
+      "category": "政策与落地",
+      "url": "https://www.accc.gov.au/media-release/freedom-furniture-pays-penalties-for-allegedly-misleading-claims-about-its-sales"
     },
     {
-      "title": "Skechers以自提优惠接续圣诞选购",
-      "comment": "指定款到店自提减15%至12月24日，优惠与取货方式直接绑定。",
+      "title": "Naturalizer把限价和出价放在同一专场",
+      "comment": "节礼日专区单款不超99澳元，另可出价。页面应区分标价与待确认的优惠。",
       "category": "竞品当期活动",
-      "url": "https://www.skechers.com/m/sitewide-offer/?prefn1=gender&prefv1=W"
+      "url": "https://www.naturalizer.com.au/collections/boxing-day-sale-2026"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0143.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0144.html"
 }
