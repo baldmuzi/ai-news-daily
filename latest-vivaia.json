@@ -1,33 +1,33 @@
 {
-  "edition": "0144",
-  "date": "2026年12月23日 09:52",
-  "intro": "节前选鞋，尺码有货和礼物退换会影响购买决定。Zalando测试按库存排序，澳洲节礼日促销则提醒运营核对优惠期限与实际到手价。",
+  "edition": "0145",
+  "date": "2026年12月24日 09:15",
+  "intro": "澳洲商家提前启动节礼日折扣，临时送礼和节后自购需求交替。活动页可先说清礼卡何时能用，再按尺码引导顾客挑选降价鞋款。",
   "tags": [
-    "尺码库存",
-    "促销期限",
-    "节日网购",
-    "购物车出价",
-    "收礼人退换"
+    "节礼日支出",
+    "达人寄样",
+    "衣橱搭配",
+    "礼卡激活",
+    "按尺码选购"
   ],
   "top3": [
     {
-      "title": "先展示顾客尺码有货的款色",
-      "comment": "Zalando测试中加购量相对增加4%，可先排查缺码颜色是否占据推荐位。",
-      "category": "竞品经营",
-      "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling/"
+      "title": "澳洲节礼日折扣已提前启动",
+      "comment": "服饰、鞋履和配件预计销售2.32亿澳元，复盘还要算上提前成交的订单。",
+      "category": "消费与购买行为",
+      "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
     },
     {
-      "title": "促销倒计时要与实际价格一致",
-      "comment": "澳洲商家折扣延续到截止日后，已缴罚款。跨年连促应先核对同款价格。",
-      "category": "政策与落地",
-      "url": "https://www.accc.gov.au/media-release/freedom-furniture-pays-penalties-for-allegedly-misleading-claims-about-its-sales"
-    },
-    {
-      "title": "Naturalizer把限价和出价放在同一专场",
-      "comment": "节礼日专区单款不超99澳元，另可出价。页面应区分标价与待确认的优惠。",
+      "title": "礼卡收到了，何时能使用？",
+      "comment": "Birkenstock礼卡邮件一小时内送达，激活最长24小时，送礼页应分开提示。",
       "category": "竞品当期活动",
-      "url": "https://www.naturalizer.com.au/collections/boxing-day-sale-2026"
+      "url": "https://www.birkenstock.com/us"
+    },
+    {
+      "title": "达人寄样先确认意愿，再决定复寄",
+      "comment": "Sun Bum寄出311份样品包，250位达人发帖。复寄名单可参考实际试用内容。",
+      "category": "社媒与内容营销",
+      "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0144.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0145.html"
 }
