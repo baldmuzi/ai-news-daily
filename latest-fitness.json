@@ -1,33 +1,33 @@
 {
-  "edition": "0140",
-  "date": "2026年12月23日 09:47",
-  "intro": "从街拍里的彩色紧身裤配鞋，到越南度假村的混合训练和中国户外新春系列，Fanka 可把全球女性运动新场景拍成压缩裤配鞋与旅行换装指南。",
+  "edition": "0141",
+  "date": "2026年12月24日 09:17",
+  "intro": "从高尔夫球场到加拿大冰球看台，再到重庆雪地，全球女性运动有了新穿搭场景。Fanka 可用挥杆试穿、球迷换装和雪地分层展示运动内衣与压缩裤。",
   "tags": [
-    "彩裤配鞋",
-    "训练旅行",
-    "新春户外",
-    "女足职业发展",
-    "冬训安排"
+    "挥杆试穿",
+    "冰球应援",
+    "雪上定向",
+    "教练歌单",
+    "独处恢复"
   ],
   "top3": [
     {
-      "title": "彩色紧身裤怎么配鞋？三组街拍给出不同答案",
-      "comment": "同一条彩色压缩裤换三双鞋，拍摄同色、黑白和撞色搭配投票。"
+      "title": "高尔夫球手试内衣，挥杆和走完全程都要考虑",
+      "comment": "用俯身、转体和背包行走三个镜头，示范如何在球衣下试运动内衣。"
     },
     {
-      "title": "岘港度假村把混合训练、补给和恢复排进同一行程",
-      "comment": "从岘港混合训练俱乐部切入，演示一只旅行包如何覆盖训练到用餐。"
+      "title": "渥太华女子冰球赛把节日毛衣搬上大屏",
+      "comment": "保留训练压缩裤，换上节日毛衣，用手写应援牌完成看台转场。"
     },
     {
-      "title": "可隆把苏绣岩羊图案做进新春户外系列",
-      "comment": "跟拍原创图案从草图到裤侧线条的变化，用迈步镜头展示穿着效果。"
+      "title": "重庆冰雪运动季新增雪上定向越野赛",
+      "comment": "跟拍两人轮流看图找点，展示雪地行进和停留时的分层穿搭。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0140.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0141.html",
   "blog": {
-    "title": "What Color Sneakers Should You Wear With Colored Leggings?",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/what-color-sneakers-to-wear-with-colored-leggings.html",
-    "summary": "由本期彩色紧身裤与运动鞋街拍延展，按裤色、鞋面和袜口整理日常搭配方法。"
+    "title": "How to Choose a Sports Bra to Wear Under a Golf Polo",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/how-to-choose-a-sports-bra-for-golf.html",
+    "summary": "从第 0141 期业余女球手的内衣需求出发，教读者穿上球衣，用俯身、挥杆和背包行走检查肩带与下围。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
