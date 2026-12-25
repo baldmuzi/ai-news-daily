@@ -1,33 +1,33 @@
 {
-  "edition": "0141",
-  "date": "2026年12月24日 09:17",
-  "intro": "从高尔夫球场到加拿大冰球看台，再到重庆雪地，全球女性运动有了新穿搭场景。Fanka 可用挥杆试穿、球迷换装和雪地分层展示运动内衣与压缩裤。",
+  "edition": "0142",
+  "date": "2026年12月25日 09:13",
+  "intro": "从纽约热教室到武汉冰雪季，全球女性运动有了新课表和新拍法。Fanka 可用压缩裤换装、课后打包和女运动员跟拍，讲清一套装备怎么用。",
   "tags": [
-    "挥杆试穿",
-    "冰球应援",
-    "雪上定向",
-    "教练歌单",
-    "独处恢复"
+    "热瑜伽扩课",
+    "女运动员创作",
+    "冰雪短视频",
+    "早晚状态记录",
+    "球迷周边"
   ],
   "top3": [
     {
-      "title": "高尔夫球手试内衣，挥杆和走完全程都要考虑",
-      "comment": "用俯身、转体和背包行走三个镜头，示范如何在球衣下试运动内衣。"
+      "title": "纽约热瑜伽馆扩课，垫上普拉提也进了热教室",
+      "comment": "用一次开包演示，讲清热瑜伽和垫上普拉提课后的干湿分装。"
     },
     {
-      "title": "渥太华女子冰球赛把节日毛衣搬上大屏",
-      "comment": "保留训练压缩裤，换上节日毛衣，用手写应援牌完成看台转场。"
+      "title": "女运动员经营社媒，谁来承担拍摄和剪辑？",
+      "comment": "给女运动员配跟拍与剪辑支持，让她自己选出最想讲的细节。"
     },
     {
-      "title": "重庆冰雪运动季新增雪上定向越野赛",
-      "comment": "跟拍两人轮流看图找点，展示雪地行进和停留时的分层穿搭。"
+      "title": "武汉冰雪季将办高校短视频赛，快闪走进商圈",
+      "comment": "用系鞋带的同一动作衔接校园、商场与冰场，展示分层穿搭。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0141.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0142.html",
   "blog": {
-    "title": "How to Choose a Sports Bra to Wear Under a Golf Polo",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/how-to-choose-a-sports-bra-for-golf.html",
-    "summary": "从第 0141 期业余女球手的内衣需求出发，教读者穿上球衣，用俯身、挥杆和背包行走检查肩带与下围。"
+    "title": "What to Bring to Hot Yoga: A Packing List for Your First Class",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/what-to-bring-to-hot-yoga-packing-list.html",
+    "summary": "从第 0142 期纽约热瑜伽馆扩课延展，按出门、入场和换装顺序整理热瑜伽装备，教读者分开收纳干衣与汗湿的压缩裤。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
