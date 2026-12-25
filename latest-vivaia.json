@@ -1,33 +1,33 @@
 {
-  "edition": "0145",
-  "date": "2026年12月24日 09:15",
-  "intro": "澳洲商家提前启动节礼日折扣，临时送礼和节后自购需求交替。活动页可先说清礼卡何时能用，再按尺码引导顾客挑选降价鞋款。",
+  "edition": "0146",
+  "date": "2026年12月25日 09:14",
+  "intro": "英国节礼日支出预计高于次日，到店人数却可能更少。活动排期可分开看客流和成交，促销页则应在选码前讲清各档退换条件。",
   "tags": [
-    "节礼日支出",
-    "达人寄样",
-    "衣橱搭配",
-    "礼卡激活",
-    "按尺码选购"
+    "节礼日预算",
+    "免邮门槛",
+    "视频互动",
+    "分档退换",
+    "同色选鞋"
   ],
   "top3": [
     {
-      "title": "澳洲节礼日折扣已提前启动",
-      "comment": "服饰、鞋履和配件预计销售2.32亿澳元，复盘还要算上提前成交的订单。",
+      "title": "英国节礼日消费与客流高峰或错开",
+      "comment": "26日支出预计达37.3亿英镑，27日到店人数或更多，投放排期应兼顾成交时点。",
       "category": "消费与购买行为",
-      "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+      "url": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/"
     },
     {
-      "title": "礼卡收到了，何时能使用？",
-      "comment": "Birkenstock礼卡邮件一小时内送达，激活最长24小时，送礼页应分开提示。",
+      "title": "FRANKIE4把退换条件写在选码区",
+      "comment": "七折款可按条件换码，129澳元款选错码不能换。不同折扣档应分别提示。",
       "category": "竞品当期活动",
-      "url": "https://www.birkenstock.com/us"
+      "url": "https://frankie4.com/collections/boxing-day-sale"
     },
     {
-      "title": "达人寄样先确认意愿，再决定复寄",
-      "comment": "Sun Bum寄出311份样品包，250位达人发帖。复寄名单可参考实际试用内容。",
-      "category": "社媒与内容营销",
-      "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/"
+      "title": "标价不变，顾客实付仍可能上升",
+      "comment": "Kirrin Finch把美国免邮门槛从200调至300美元，应重算单件订单的含运费总价。",
+      "category": "价格与渠道",
+      "url": "https://apnews.com/article/eefe2bf81647a25d8d25599efce0ee55"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0145.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0146.html"
 }
