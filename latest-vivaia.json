@@ -1,33 +1,33 @@
 {
-  "edition": "0146",
-  "date": "2026年12月25日 09:14",
-  "intro": "英国节礼日支出预计高于次日，到店人数却可能更少。活动排期可分开看客流和成交，促销页则应在选码前讲清各档退换条件。",
+  "edition": "0147",
+  "date": "2026年12月28日 09:20",
+  "intro": "英国媒体把纽约造型直接链接到 VIVAIA Siena。节后选购还要看尺码与退换条件，值得先检查同款链接、终售提示和收礼人的换码路径。",
   "tags": [
-    "节礼日预算",
-    "免邮门槛",
-    "视频互动",
-    "分档退换",
-    "同色选鞋"
+    "同款导购",
+    "分时客流",
+    "终售选码",
+    "收礼换码",
+    "会员折扣"
   ],
   "top3": [
     {
-      "title": "英国节礼日消费与客流高峰或错开",
-      "comment": "26日支出预计达37.3亿英镑，27日到店人数或更多，投放排期应兼顾成交时点。",
-      "category": "消费与购买行为",
-      "url": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/"
+      "title": "从造型报道到 Siena 同款",
+      "comment": "英国媒体标出 Siena 同款并直链商品，先检查读者能否找到对应配色和尺码。",
+      "category": "社媒与内容营销",
+      "url": "https://www.womanandhome.com/fashion/fashion-news/lily-collins-vivaia-loafers/"
     },
     {
-      "title": "FRANKIE4把退换条件写在选码区",
-      "comment": "七折款可按条件换码，129澳元款选错码不能换。不同折扣档应分别提示。",
-      "category": "竞品当期活动",
-      "url": "https://frankie4.com/collections/boxing-day-sale"
-    },
-    {
-      "title": "标价不变，顾客实付仍可能上升",
-      "comment": "Kirrin Finch把美国免邮门槛从200调至300美元，应重算单件订单的含运费总价。",
+      "title": "英国节礼日午间与全天客流走势不同",
+      "comment": "客流同比降幅从午间的 0.2% 扩大到全天的 9.4%，投放复盘要分时段看。",
       "category": "价格与渠道",
-      "url": "https://apnews.com/article/eefe2bf81647a25d8d25599efce0ee55"
+      "url": "https://retailtechinnovationhub.com/home/2026/12/27/uk-high-street-retailers-hit-hard-as-boxing-day-footfall-drops-94-mri-software"
+    },
+    {
+      "title": "Vessi 在选码时提示终售风险",
+      "comment": "白色 Soho 建议选大一个整码且不退换，促销款的版型说明应放在加购前。",
+      "category": "竞品当期活动",
+      "url": "https://vessi.com/collections/boxing-week-sale?filter.p.m.field.gender=Women&filter.p.m.field.gender=Unisex"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0146.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0147.html"
 }
