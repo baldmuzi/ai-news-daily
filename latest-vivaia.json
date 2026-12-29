@@ -1,33 +1,33 @@
 {
-  "edition": "0147",
-  "date": "2026年12月28日 09:20",
-  "intro": "英国媒体把纽约造型直接链接到 VIVAIA Siena。节后选购还要看尺码与退换条件，值得先检查同款链接、终售提示和收礼人的换码路径。",
+  "edition": "0148",
+  "date": "2026年12月29日 09:40",
+  "intro": "美国服装打折范围收窄，达人为售罄鞋款补上替代链接。年末可先检查哪些款色需要降价，再用同楦推荐帮助老客找到合适的新款。",
   "tags": [
-    "同款导购",
-    "分时客流",
-    "终售选码",
-    "收礼换码",
-    "会员折扣"
+    "折扣覆盖率",
+    "售罄替代",
+    "同楦选款",
+    "礼卡退款",
+    "配色价差"
   ],
   "top3": [
     {
-      "title": "从造型报道到 Siena 同款",
-      "comment": "英国媒体标出 Siena 同款并直链商品，先检查读者能否找到对应配色和尺码。",
-      "category": "社媒与内容营销",
-      "url": "https://www.womanandhome.com/fashion/fashion-news/lily-collins-vivaia-loafers/"
-    },
-    {
-      "title": "英国节礼日午间与全天客流走势不同",
-      "comment": "客流同比降幅从午间的 0.2% 扩大到全天的 9.4%，投放复盘要分时段看。",
+      "title": "美国服装打折商品占比降至45%",
+      "comment": "参促占比和平均降幅恰好都是45%，复盘时应分开看哪些款降了价、降了多少。",
       "category": "价格与渠道",
-      "url": "https://retailtechinnovationhub.com/home/2026/12/27/uk-high-street-retailers-hit-hard-as-boxing-day-footfall-drops-94-mri-software"
+      "url": "https://www.glossy.co/fashion/fashion-retailers-discounting-full-price-sales-2026/"
     },
     {
-      "title": "Vessi 在选码时提示终售风险",
-      "comment": "白色 Soho 建议选大一个整码且不退换，促销款的版型说明应放在加购前。",
+      "title": "鞋款售罄后，达人保留原名并列出替代款",
+      "comment": "视频说明栏把替代链接放在售罄提示后，旧内容仍能引导顾客继续选购。",
+      "category": "社媒与内容营销",
+      "url": "https://www.youtube.com/watch?v=GKY1WPZ9WJA"
+    },
+    {
+      "title": "Vagabond 把同楦长靴和短靴放进一组",
+      "comment": "同鞋楦款式集中展示，方便老客沿用熟悉的脚感选款，再核对筒高与尺码。",
       "category": "竞品当期活动",
-      "url": "https://vessi.com/collections/boxing-week-sale?filter.p.m.field.gender=Women&filter.p.m.field.gender=Unisex"
+      "url": "https://www.vagabond.com/us/women/footwear/editions/"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0147.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0148.html"
 }
