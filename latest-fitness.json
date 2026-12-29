@@ -1,33 +1,33 @@
 {
-  "edition": "0143",
-  "date": "2026年12月28日 09:15",
-  "intro": "从福州的跑后装备到澳洲女将的生育选择，女性运动需求延伸到训练之外。Fanka 可拍压缩裤配长靴的试穿课，也可听女运动员讲她希望得到的支持。",
+  "edition": "0144",
+  "date": "2026年12月29日 09:40",
+  "intro": "从美国女性力量训练新广告到英国跑步装备指南，Fanka 可请女性讲讲练力量的生活目标，再用一条压缩裤实测手机放哪儿更顺手。",
   "tags": [
-    "运动恢复",
-    "女将生育",
-    "长靴穿搭",
-    "口播教学",
-    "跑者服务"
+    "女性力量",
+    "跑步收纳",
+    "短视频剪辑",
+    "恢复跑",
+    "运动社群"
   ],
   "top3": [
     {
-      "title": "361° 把运动恢复单列，选装备从赛前减量讲到下次开练",
-      "comment": "用女跑者的三套换装讲清何时偏爱贴合，何时想穿宽松，不承诺恢复功效。"
+      "title": "练力量是为了什么？Ladder 请 Hilary Duff 从舞台和家庭讲起",
+      "comment": "跟拍训练和生活中的同一个动作，让女性自己讲想练出怎样的力量。"
     },
     {
-      "title": "备战奥运也想当妈妈，澳洲赛艇选手谈队友如何支持她",
-      "comment": "让女运动员讲队友帮到她的小事，是否谈治疗细节由她决定。"
+      "title": "跑步时手机放哪儿？英国运动装指南把口袋单列出来",
+      "comment": "同一部带壳手机分别放进压缩裤侧袋和腰包，比较跑动、弯腰与取放。"
     },
     {
-      "title": "紧身裤配平底长靴，外套长度怎么选？",
-      "comment": "同一条压缩裤换短夹克与长大衣，再拍坐下时靴筒内的裤脚。"
+      "title": "一个动作只剪一次完整示范，次数留在屏幕上",
+      "comment": "观察线索。用一次完整示范配次数字幕，方便观众暂停看动作。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0143.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0144.html",
   "blog": {
-    "title": "How to Wear Leggings With Knee-High Boots Without Bunching",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/how-to-wear-leggings-with-knee-high-boots-without-bunching.html",
-    "summary": "从第 0143 期平底长靴穿搭延展，用裤长、袜口位置和坐姿试穿三步，解决压缩裤在靴筒内堆褶的问题。"
+    "title": "Where to Carry Your Phone While Running in Leggings",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/where-to-carry-your-phone-while-running-in-leggings.html",
+    "summary": "从第 0144 期英国跑步装备指南延展，比较侧袋、后腰袋与跑步腰包，用带壳手机测试晃动、取放和弯腰时的舒适度。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
