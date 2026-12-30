@@ -1,33 +1,33 @@
 {
-  "edition": "0148",
-  "date": "2026年12月29日 09:40",
-  "intro": "美国服装打折范围收窄，达人为售罄鞋款补上替代链接。年末可先检查哪些款色需要降价，再用同楦推荐帮助老客找到合适的新款。",
+  "edition": "0149",
+  "date": "2026年12月30日 09:49",
+  "intro": "美国百货反映暖冬拖累部分鞋款销售，英国跨年配送进入最后截单日。冬靴可按地区复盘，节后优先核对退货资格与缺码商品重新上架的时间。",
   "tags": [
-    "折扣覆盖率",
-    "售罄替代",
-    "同楦选款",
-    "礼卡退款",
-    "配色价差"
+    "暖冬备货",
+    "跨年截单",
+    "退货再售",
+    "折扣品退货",
+    "冬靴内衬"
   ],
   "top3": [
     {
-      "title": "美国服装打折商品占比降至45%",
-      "comment": "参促占比和平均降幅恰好都是45%，复盘时应分开看哪些款降了价、降了多少。",
+      "title": "Von Maur 称暖冬影响 UGG 销售",
+      "comment": "百货其他品类表现较好，鞋类却未达预期。冬靴降价前可先比较各地气温与售出比例。",
+      "category": "竞品经营",
+      "url": "https://wwd.com/business-news/retail/2026-holiday-results-positive-macro-eco-headwinds-weather-1239511214/"
+    },
+    {
+      "title": "退货还在周转车上，顾客已选中商品",
+      "comment": "美国门店出现退货等待上架时就被选中的案例，断码款值得优先核对再售时间。",
       "category": "价格与渠道",
-      "url": "https://www.glossy.co/fashion/fashion-retailers-discounting-full-price-sales-2026/"
+      "url": "https://www.25newsnow.com/2026/12/28/central-illinois-shoppers-return-post-christmas-rush/"
     },
     {
-      "title": "鞋款售罄后，达人保留原名并列出替代款",
-      "comment": "视频说明栏把替代链接放在售罄提示后，旧内容仍能引导顾客继续选购。",
-      "category": "社媒与内容营销",
-      "url": "https://www.youtube.com/watch?v=GKY1WPZ9WJA"
-    },
-    {
-      "title": "Vagabond 把同楦长靴和短靴放进一组",
-      "comment": "同鞋楦款式集中展示，方便老客沿用熟悉的脚感选款，再核对筒高与尺码。",
+      "title": "Dune London 跨年自提比次日达早两小时截单",
+      "comment": "英国站12月30日自提17时、次日达19时截止，节日提醒还需列明邮编限制。",
       "category": "竞品当期活动",
-      "url": "https://www.vagabond.com/us/women/footwear/editions/"
+      "url": "https://www.dunelondon.com/womens-trends/womens-party-edit-shoes-and-bags/"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0148.html"
+  "url": "https://baldmuzi.github.io/ai-news-daily/vivaia/edition-0149.html"
 }
