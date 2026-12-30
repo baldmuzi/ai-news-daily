@@ -1,33 +1,33 @@
 {
-  "edition": "0144",
-  "date": "2026年12月29日 09:40",
-  "intro": "从美国女性力量训练新广告到英国跑步装备指南，Fanka 可请女性讲讲练力量的生活目标，再用一条压缩裤实测手机放哪儿更顺手。",
+  "edition": "0145",
+  "date": "2026年12月30日 09:48",
+  "intro": "从美国教练的普拉提配件清单到湖南女子学院的四项体验课，Fanka 可跟拍女性第一次上课，看看从压缩裤裤脚到发夹，哪些细节会打断动作。",
   "tags": [
-    "女性力量",
-    "跑步收纳",
-    "短视频剪辑",
-    "恢复跑",
-    "运动社群"
+    "普拉提配件",
+    "女性健身",
+    "训练恢复",
+    "冰雪旅行",
+    "力量追踪"
   ],
   "top3": [
     {
-      "title": "练力量是为了什么？Ladder 请 Hilary Duff 从舞台和家庭讲起",
-      "comment": "跟拍训练和生活中的同一个动作，让女性自己讲想练出怎样的力量。"
+      "title": "普拉提课穿什么？教练把防滑袜和软发夹也列进清单",
+      "comment": "穿上防滑袜屈膝，再躺下试发夹，拍清哪些细节会打断动作。"
     },
     {
-      "title": "跑步时手机放哪儿？英国运动装指南把口袋单列出来",
-      "comment": "同一部带壳手机分别放进压缩裤侧袋和腰包，比较跑动、弯腰与取放。"
+      "title": "新年想养成什么习惯？睡眠排在这份问卷首位",
+      "comment": "从晚课学员想早点睡的愿望出发，演示怎样少花时间整理换洗衣物。"
     },
     {
-      "title": "一个动作只剪一次完整示范，次数留在屏幕上",
-      "comment": "观察线索。用一次完整示范配次数字幕，方便观众暂停看动作。"
+      "title": "湖南女子学院把四种运动放进同一场体验课",
+      "comment": "邀请女生试一项陌生运动，记录第一个问题和学会的第一个动作。"
     }
   ],
-  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0144.html",
+  "url": "https://baldmuzi.github.io/ai-news-daily/fitness/edition-0145.html",
   "blog": {
-    "title": "Where to Carry Your Phone While Running in Leggings",
-    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/where-to-carry-your-phone-while-running-in-leggings.html",
-    "summary": "从第 0144 期英国跑步装备指南延展，比较侧袋、后腰袋与跑步腰包，用带壳手机测试晃动、取放和弯腰时的舒适度。"
+    "title": "How to Wear Pilates Grip Socks With Leggings",
+    "url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/how-to-wear-pilates-grip-socks-with-leggings.html",
+    "summary": "从第 0145 期普拉提配件清单延展，比较三种裤长与防滑袜的搭配，用屈膝和仰卧试穿检查袜跟、裤脚与发夹。"
   },
   "blog_index_url": "https://baldmuzi.github.io/ai-news-daily/fanka_html/"
 }
